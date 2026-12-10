@@ -1,0 +1,10 @@
+# Python 3.11 dependencies for vertiport feeder-loading Monte Carlo
+# simulation and bilingual policy-corpus LDA diagnostics.
+
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.2.1
+scikit-learn==1.4.2
+gensim==4.3.2
+jieba==0.42.1
+matplotlib==3.8.3
