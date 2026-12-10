@@ -1,0 +1,101 @@
+TopicID,TopicColumn,TopicLabel,AssignedDomain,DomainSet,Rank,TermEN,TermZH,WordProbability,LexiconMatch,InDTMVocabulary,DiagnosticNotes
+0,Topic0,UAM flight operations,ZU (UAM),ZU,1,flight,飞行,0.0842,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,2,utm,无人机交通管理,0.0785,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,3,take-off,起飞,0.0641,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,4,uav,无人机,0.0598,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,5,vertiport,垂直起降场,0.0546,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,6,airspace,空域,0.0512,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,7,landing,降落,0.0448,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,8,separation,间隔,0.0395,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,9,trajectory,航迹,0.0362,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+0,Topic0,UAM flight operations,ZU (UAM),ZU,10,corridor,航路走廊,0.0334,UAM,1,Dominant in DOC_08-DOC_11 and DOC_15
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,1,energy,能源,0.0796,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,2,electricity,电力,0.0724,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,3,distribution,配电,0.0618,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,4,control,控制,0.0565,Shared-Admin,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,5,cybersecurity,网络安全,0.0532,CII-Cyber,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,6,grid,电网,0.0494,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,7,substation,变电站,0.0431,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,8,scada,数据采集与监控系统,0.0389,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,9,secondary-equipment,二次设备,0.0356,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+1,Topic1,Energy-grid cybersecurity,ZE (Energy),ZE,10,protection-relay,继电保护,0.0318,Energy,1,Dominant in DOC_01-DOC_04 and DOC_12
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,1,urban,城市,0.0412,Shared-Admin,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,2,energy,能源,0.0368,Energy,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,3,grid,电网,0.0325,Energy,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,4,charging,充电,0.0294,UAM,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,5,transport,交通,0.0267,Shared-Admin,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,6,planning,规划,0.0241,Shared-Admin,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,7,municipal,市政,0.0218,Shared-Admin,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,8,facility,设施,0.0195,Shared-Admin,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,9,deployment,部署,0.0174,Shared-Admin,1,Generic municipal planning terms; residual doc weight < 0.003
+2,Topic2,Urban mobility integration,Excluded (mixed),Excluded,10,zone,区域,0.0156,Shared-Admin,1,Generic municipal planning terms; residual doc weight < 0.003
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,1,protection,保护,0.0815,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,2,critical,关键,0.0762,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,3,information,信息,0.0718,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,4,security,安全,0.0684,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,5,network,网络,0.0629,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,6,infrastructure,基础设施,0.0542,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,7,operator,运营商,0.0487,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,8,incident,安全事件,0.0416,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,9,risk-assessment,风险评估,0.0372,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+3,Topic3,CII cyber governance,Excluded (generic),Excluded,10,supervision,监督管理,0.0338,CII-Cyber,1,Domain-agnostic CII statutory language; dominant in DOC_05-DOC_07 and DOC_13
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,1,grid,电网,0.0834,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,2,demand,需求,0.0748,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,3,load,负荷,0.0692,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,4,distribution,配电,0.0645,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,5,power-planning,电力规划,0.0576,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,6,substation,变电站,0.0518,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,7,feeder,馈线,0.0469,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,8,transformer,变压器,0.0432,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,9,voltage,电压,0.0386,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+4,Topic4,Distribution grid & demand,ZE (Energy),ZE,10,peak-load,峰值负荷,0.0341,Energy,1,Co-occurs with Topic 1 in CN_Energy texts
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,1,flight,飞行,0.0768,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,2,energy,能源,0.0614,Energy,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,3,low-altitude,低空,0.0582,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,4,vertiport,垂直起降场,0.0539,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,5,battery,电池,0.0516,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,6,propulsion,推进系统,0.0484,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,7,evtol,电动垂直起降,0.0452,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,8,airworthiness,适航,0.0419,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,9,aircraft,航空器,0.0376,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+5,Topic5,UAM operations & propulsion,ZU (UAM),ZU,10,soc,荷电状态,0.0324,UAM,1,On-board aircraft propulsion energy only (not grid feeders); dominant in DOC_14
+6,Topic6,Network & data governance,Excluded (generic),Excluded,1,network,网络,0.0754,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,2,operator,运营商,0.0682,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,3,service,服务,0.0619,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,4,data,数据,0.0576,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,5,administration,管理,0.0528,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,6,governance,治理,0.0464,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,7,compliance,合规,0.0418,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,8,reporting,报告,0.0375,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,9,monitoring,监测,0.0342,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+6,Topic6,Network & data governance,Excluded (generic),Excluded,10,privacy,隐私保护,0.0309,CII-Cyber,1,Cross-cutting IT administrative vocabulary
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,1,operation,运营,0.0114,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,2,energy,能源,0.0108,Energy,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,3,urban,城市,0.0102,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,4,management,管理,0.0097,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,5,airspace,空域,0.0093,UAM,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,6,facility,设施,0.0088,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,7,planning,规划,0.0084,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,8,safety,安全,0.008,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,9,coordination,协同,0.0076,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+7,Topic7,UAM infrastructure (weak),Excluded (weak),Excluded,10,schedule,调度,0.0072,Shared-Admin,1,Max token weight < 0.012; sensitivity-tested in Note S3
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,1,management,管理,0.015,Shared-Admin,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,2,control,控制,0.0124,Shared-Admin,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,3,energy,能源,0.0094,Energy,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,4,grid,电网,0.009,Energy,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,5,airspace,空域,0.008,UAM,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,6,coordination,协同,0.0078,Shared-Admin,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,7,policy,政策,0.0075,Shared-Admin,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,8,safety,安全,0.0072,Shared-Admin,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,9,approval,审批,0.0069,Shared-Admin,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+8,Topic8,Energy-UAM interface (weak),Excluded (borderline),Excluded,10,emergency,应急,0.0066,Shared-Admin,1,Administrative token dominates (0.015 vs 0.009/0.008); tested in Table S11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,1,evtol,电动垂直起降,0.0794,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,2,charging,充电,0.0688,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,3,vertiport,垂直起降场,0.0642,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,4,planning,规划,0.0585,Shared-Admin,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,5,lae,低空经济,0.0564,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,6,low-altitude,低空,0.0521,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,7,pad,起降坪,0.0446,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,8,corridor,航路走廊,0.0412,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,9,route,航线,0.0378,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
+9,Topic9,Low-altitude economy policy,ZU (UAM),ZU,10,fleet,机队,0.0345,UAM,1,Highest weight in municipal plans DOC_10 and DOC_11
